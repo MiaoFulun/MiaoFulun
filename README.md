@@ -1,3 +1,10 @@
-## 🌱 News 🌱
+## Research Interests
 
-- <a name="sppr-net"></a>**2026** · Our manuscript introduces [SPPR-Net](https://github.com/MiaoFulun#sppr-net) for detecting small floating targets in sea clutter.
+- Radar Signal Processing
+- Sea Clutter Modeling and Suppression
+- Maritime Small Target Detection
+- Spatio-Temporal Deep Learning
+
+## News
+
+- **2026** · Our manuscript introduces **SPPR-Net** for detecting small floating targets in sea clutter.
